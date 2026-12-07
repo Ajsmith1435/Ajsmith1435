@@ -6,10 +6,3 @@
 
 > Building the future of open source at [Open Core Ventures](https://opencoreventures.com)
 
-<div align="center">
-  
-  *"**The credit belongs to the man who is actually in the arena**"*  
-  <br>
-  <sub>— Theodore Roosevelt</sub>
-  
-</div> 
