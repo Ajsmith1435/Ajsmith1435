@@ -2,7 +2,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex%20Smith-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/alex-james-smith/)
 
-## Open Core | Generalist
+## Sprag | Open Core Ventures
 
-> Building the future of open source at [Open Core Ventures](https://opencoreventures.com)
+> Building Voice AI at [Sprag] (Sprag.ai)
+> Building the future of open source companies at [Open Core Ventures](https://opencoreventures.com)
 
