@@ -6,5 +6,5 @@
 
 > Building Voice AI at [Sprag](https://sprag.ai) 
 > 
-> Building the future of open source companies at [Open Core Ventures](https://opencoreventures.com)
+> Building the next great open source companies at [Open Core Ventures](https://opencoreventures.com)
 
